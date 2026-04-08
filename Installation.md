@@ -1,5 +1,3 @@
-# Installation
-
 ## Depuis la release GitHub (recommandé)
 
 1. Aller sur [Releases](https://github.com/NicolasGounotEsiea/Lumina/releases/latest)
