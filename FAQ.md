@@ -1,5 +1,3 @@
-# FAQ
-
 ## Lumina Control est-il gratuit ?
 
 Lumina Control est un logiciel propriétaire. Consulter la page [Releases](https://github.com/NicolasGounotEsiea/Lumina/releases) pour les conditions de distribution.
