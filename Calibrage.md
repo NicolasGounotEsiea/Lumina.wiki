@@ -1,5 +1,3 @@
-# Calibrage
-
 Lumina Control propose deux outils de calibrage : le **dialog RGB** par écran et l'**assistant guidé** en 6 étapes.
 
 ---
