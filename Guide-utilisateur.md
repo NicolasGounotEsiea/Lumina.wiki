@@ -1,5 +1,3 @@
-# Guide utilisateur
-
 ## Icône tray
 
 Lumina Control vit dans la zone de notification Windows (barre des tâches, côté droit).
